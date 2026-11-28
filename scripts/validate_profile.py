@@ -90,7 +90,9 @@ def svg_errors(text):
     issues = []
     for node in tree.iter():
         name = node.tag.rsplit("}", 1)[-1].lower()
-        if name in {"script", "foreignobject", "image", "style", "iframe", "a"}:
+        if name in {"script", "foreignobject", "image", "style", "iframe", "a",
+                    "animate", "animatecolor", "animatemotion", "animatetransform",
+                    "set", "discard", "mpath"}:
             issues.append("prohibited SVG element")
         for key, value in node.attrib.items():
             attr = key.rsplit("}", 1)[-1].lower()

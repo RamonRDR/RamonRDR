@@ -70,6 +70,22 @@ class ProfileQualityTests(unittest.TestCase):
     def test_svg_external_resource(self):
         self.assertTrue(svg_errors('<svg xmlns="http://www.w3.org/2000/svg"><g fill="url(https://example.com/a)"/></svg>'))
 
+    def test_svg_animation_external_reference(self):
+        svg = ('<svg xmlns="http://www.w3.org/2000/svg">'
+               '<use id="target" href="#local"/>'
+               '<set href="#target" attributeName="href" '
+               'to="https://example.com/remote.svg#shape"/></svg>')
+        self.assertTrue(svg_errors(svg))
+        self.write(BADGES["en"], svg)
+        self.assertTrue(any("prohibited SVG element" in e for e in validate(self.root)))
+
+    def test_svg_other_animation_elements(self):
+        for tag in ("animate", "animateColor", "animateMotion",
+                    "animateTransform", "discard", "mpath"):
+            with self.subTest(tag=tag):
+                self.assertTrue(svg_errors(
+                    f'<svg xmlns="http://www.w3.org/2000/svg"><{tag}/></svg>'))
+
     def test_secret_pattern_redacted(self):
         token = "ghp_" + "A" * 36
         self.write("docs/extra.md", token)
