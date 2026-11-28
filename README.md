@@ -366,12 +366,10 @@ Public source code is linked below. Badges reflect technologies implemented in e
 <p><img src="https://img.shields.io/github/stars/RamonRDR/fullstack-calculator?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/fullstack-calculator?style=flat-square" alt="Forks" /></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/python-study-guide">Python Study Guide</a></h3>
-<p><img src="https://img.shields.io/badge/PUBLIC_REPOSITORY-2EA44F?style=flat-square" alt="PUBLIC REPOSITORY" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /> <img src="https://img.shields.io/badge/Code_Review-526D7C?style=flat-square" alt="Code Review" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/openpyxl-227245?style=flat-square" alt="openpyxl" /> <img src="https://img.shields.io/badge/requests-4B0082?style=flat-square" alt="requests" /> <img src="https://img.shields.io/badge/unittest-2E7D32?style=flat-square" alt="unittest" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-4169E1?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Multilingual Python study and reference guide (EN / PT-BR / ES) with tested examples, eight completed practical projects, documented review workflows and CI checks.</p>
-<p><small>Documented CI snapshot: <strong>406 pytest passes on Linux</strong>, 63 on Windows, <strong>184 validated examples</strong> and <strong>2,487 Markdown links checked</strong>. Platform test suites overlap; counts must not be summed. <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/34731456104">Quality run evidence</a>.</small></p>
-
-<p><img src="https://img.shields.io/github/stars/RamonRDR/python-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/python-study-guide?style=flat-square" alt="Forks" /></p>
+<h3>Elizabeth Cheffer Website</h3>
+<p><img src="https://img.shields.io/badge/PRIVATE_SOURCE-555555?style=flat-square" alt="PRIVATE SOURCE" /> <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat-square" alt="Hostinger" /></p>
+<p>Institutional website for Elizabeth Cheffer's beauty studio, built with Next.js, React and TypeScript and hosted on Hostinger.</p>
+<p><a href="https://elizabethcheffer.com.br/"><strong>Live website</strong></a></p>
 </td>
 </tr>
 <tr>
@@ -392,6 +390,37 @@ Public source code is linked below. Badges reflect technologies implemented in e
 </td>
 </tr>
 </table>
+
+---
+
+<!-- learning-hub:start -->
+<h2 align="center">Ramon Rodriguez Learning Hub</h2>
+<p align="center"><strong>Explore. Learn. Build.</strong></p>
+<p align="center">Free, open-source learning resources in English, Brazilian Portuguese and Spanish, with independent study guides, practical exercises, projects and professional engineering workflows.</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/python-study-guide/blob/main/README.md">Python Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/python-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-python-en.svg" alt="Study Python" width="207" height="34" /></a></p>
+<p><small>Published release: <a href="https://github.com/RamonRDR/python-study-guide/releases/tag/v2.0.0">v2.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/PUBLIC_REPOSITORY-2EA44F?style=flat-square" alt="PUBLIC REPOSITORY" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /> <img src="https://img.shields.io/badge/Code_Review-526D7C?style=flat-square" alt="Code Review" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/openpyxl-227245?style=flat-square" alt="openpyxl" /> <img src="https://img.shields.io/badge/requests-4B0082?style=flat-square" alt="requests" /> <img src="https://img.shields.io/badge/unittest-2E7D32?style=flat-square" alt="unittest" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-4169E1?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Multilingual Python study and reference guide (EN / PT-BR / ES) with tested examples, eight completed practical projects, documented review workflows and CI checks.</p>
+<p><small>Documented CI snapshot: <strong>406 pytest passes on Linux</strong>, 63 on Windows, <strong>184 validated examples</strong> and <strong>2,487 Markdown links checked</strong>. Platform test suites overlap; counts must not be summed. <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/34731456104">Quality run evidence</a>.</small></p>
+
+<p><img src="https://img.shields.io/github/stars/RamonRDR/python-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/python-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/git-study-guide/blob/main/README.md">Git Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/git-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-git-en.svg" alt="Study Git" width="207" height="34" /></a></p>
+<p><small>Published release: <a href="https://github.com/RamonRDR/git-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Learn version control, collaboration, GitHub and GitLab, safe recovery, CI/CD and professional workflows through practical lessons and exercises.</p>
+<p><img src="https://img.shields.io/github/stars/RamonRDR/git-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/git-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
+</tr>
+</table>
+<!-- learning-hub:end -->
 
 ---
 
