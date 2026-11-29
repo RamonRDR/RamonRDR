@@ -396,6 +396,7 @@ El código público está enlazado. Las insignias reflejan tecnologías realment
 <!-- learning-hub:start -->
 <h2 align="center">Ramon Rodriguez Learning Hub</h2>
 <p align="center"><strong>Explora. Aprende. Construye.</strong></p>
+<p align="center"><a href="https://github.com/RamonRDR/learning-hub/blob/main/docs/localized/README.es.md"><img src="../assets/learning-hub/badge-es.svg" alt="Explora Learning Hub" width="207" height="34" /></a></p>
 <p align="center">Recursos educativos gratuitos y de código abierto en inglés, portugués de Brasil y español, con guías de estudio independientes, ejercicios prácticos, proyectos y flujos profesionales de ingeniería.</p>
 
 <table>
