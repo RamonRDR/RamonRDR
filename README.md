@@ -396,6 +396,7 @@ Public source code is linked below. Badges reflect technologies implemented in e
 <!-- learning-hub:start -->
 <h2 align="center">Ramon Rodriguez Learning Hub</h2>
 <p align="center"><strong>Explore. Learn. Build.</strong></p>
+<p align="center"><a href="https://github.com/RamonRDR/learning-hub/blob/main/README.md"><img src="assets/learning-hub/badge-en.svg" alt="Explore Learning Hub" width="207" height="34" /></a></p>
 <p align="center">Free, open-source learning resources in English, Brazilian Portuguese and Spanish, with independent study guides, practical exercises, projects and professional engineering workflows.</p>
 
 <table>
