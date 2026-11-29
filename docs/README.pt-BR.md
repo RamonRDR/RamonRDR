@@ -396,6 +396,7 @@ O código público está nos links. Os badges refletem tecnologias realmente usa
 <!-- learning-hub:start -->
 <h2 align="center">Ramon Rodriguez Learning Hub</h2>
 <p align="center"><strong>Explore. Aprenda. Construa.</strong></p>
+<p align="center"><a href="https://github.com/RamonRDR/learning-hub/blob/main/docs/localized/README.pt-BR.md"><img src="../assets/learning-hub/badge-pt-br.svg" alt="Explore o Learning Hub" width="207" height="34" /></a></p>
 <p align="center">Recursos educacionais gratuitos e de código aberto em inglês, português do Brasil e espanhol, com guias de estudo independentes, exercícios práticos, projetos e fluxos profissionais de engenharia.</p>
 
 <table>
