@@ -420,6 +420,16 @@ Public source code is linked below. Badges reflect technologies implemented in e
 <p><img src="https://img.shields.io/github/stars/RamonRDR/git-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/git-study-guide?style=flat-square" alt="Forks" /></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/sql-study-guide/blob/main/README.md">SQL Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/sql-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-sql-en.svg" alt="Study SQL" width="207" height="34" /></a></p>
+<p><small>Published release: <a href="https://github.com/RamonRDR/sql-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/SQL-F5B416?style=flat-square" alt="SQL" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-4169E1?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Learn relational databases and SQL with SQLite and PostgreSQL: queries, joins, data modeling, transactions, performance and security, through practical projects, exercises and interview preparation.</p>
+<p><img src="https://img.shields.io/github/stars/RamonRDR/sql-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/sql-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
+</tr>
 </table>
 <!-- learning-hub:end -->
 
