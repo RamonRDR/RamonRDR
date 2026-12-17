@@ -429,6 +429,14 @@ O código público está nos links. Os badges refletem tecnologias realmente usa
 <p>Aprenda bancos de dados relacionais e SQL com SQLite e PostgreSQL: consultas, joins, modelagem de dados, transações, desempenho e segurança, com projetos práticos, exercícios e preparação para entrevistas.</p>
 <p><img src="https://img.shields.io/github/stars/RamonRDR/sql-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/sql-study-guide?style=flat-square" alt="Forks" /></p>
 </td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/docs/localized/README.pt-BR.md">Terminal &amp; CLI Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../assets/learning-hub/study-terminal-pt-br.svg" alt="Estude Terminal" width="207" height="34" /></a></p>
+<p><small>Release publicada: <a href="https://github.com/RamonRDR/terminal-cli-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/CMD-4D4D4D?style=flat-square&amp;logo=windowsterminal&amp;logoColor=white" alt="CMD" /> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Zsh-F15A24?style=flat-square&amp;logo=zsh&amp;logoColor=white" alt="Zsh" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-0E7A3C?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Aprenda terminais e linha de comando multiplataforma com CMD, PowerShell, Bash e Zsh: navegação, arquivos, processamento de texto, scripts de shell e automação, com projetos práticos, desafios e preparação para entrevistas.</p>
+<p><img src="https://img.shields.io/github/stars/RamonRDR/terminal-cli-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/terminal-cli-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
 </tr>
 </table>
 <!-- learning-hub:end -->
