@@ -438,6 +438,16 @@ Public source code is linked below. Badges reflect technologies implemented in e
 <p><img src="https://img.shields.io/github/stars/RamonRDR/terminal-cli-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/terminal-cli-study-guide?style=flat-square" alt="Forks" /></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/README.md">HTTP &amp; API Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-http-api-en.svg" alt="Study HTTP &amp; API" width="207" height="34" /></a></p>
+<p><small>Published release: <a href="https://github.com/RamonRDR/http-api-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/HTTP-8B5CF6?style=flat-square" alt="HTTP" /> <img src="https://img.shields.io/badge/REST-176B87?style=flat-square" alt="REST" /> <img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square" alt="OpenAPI 3.1" /> <img src="https://img.shields.io/badge/curl-073551?style=flat-square" alt="curl" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square" alt="Python stdlib" /> <img src="https://img.shields.io/badge/EN_%2F_PT--BR_%2F_ES-334155?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Learn HTTP, REST and API contracts with curl, a local practice API, practical projects, and technical interview preparation.</p>
+<p><img src="https://img.shields.io/github/stars/RamonRDR/http-api-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/http-api-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
+</tr>
 </table>
 <!-- learning-hub:end -->
 
