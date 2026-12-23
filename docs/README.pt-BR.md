@@ -447,6 +447,14 @@ O código público está nos links. Os badges refletem tecnologias realmente usa
 <p>Aprenda HTTP, REST e contratos de API com curl, uma API local de prática, projetos práticos e preparação para entrevistas técnicas.</p>
 <p><img src="https://img.shields.io/github/stars/RamonRDR/http-api-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/http-api-study-guide?style=flat-square" alt="Forks" /></p>
 </td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/docs/localized/README.pt-BR.md">FastAPI Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../assets/learning-hub/study-fastapi-pt-br.svg" alt="Estude FastAPI" width="207" height="34" /></a></p>
+<p><small>Release publicada: <a href="https://github.com/RamonRDR/fastapi-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/FastAPI-EC4899?style=flat-square" alt="FastAPI" /> <img src="https://img.shields.io/badge/Pydantic-BE185D?style=flat-square" alt="Pydantic" /> <img src="https://img.shields.io/badge/SQLAlchemy-176B87?style=flat-square" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square" alt="pytest" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/EN_%2F_PT--BR_%2F_ES-334155?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Aprenda a criar APIs em Python com FastAPI e Pydantic: bancos de dados, segurança, testes e contratos OpenAPI, com um serviço de prática, projetos práticos, desafios e preparação para entrevistas técnicas.</p>
+<p><img src="https://img.shields.io/github/stars/RamonRDR/fastapi-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/fastapi-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
 </tr>
 </table>
 <!-- learning-hub:end -->
