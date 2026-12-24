@@ -456,6 +456,16 @@ El código público está enlazado. Las insignias reflejan tecnologías realment
 <p><img src="https://img.shields.io/github/stars/RamonRDR/fastapi-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/fastapi-study-guide?style=flat-square" alt="Forks" /></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/docs/localized/README.es.md">Software Testing Study Guide</a></h3>
+<p><a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/docs/localized/README.es.md"><img src="../assets/learning-hub/study-software-testing-es.svg" alt="Estudia Software Testing" width="207" height="34" /></a></p>
+<p><small>Versión publicada: <a href="https://github.com/RamonRDR/software-testing-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
+<p><img src="https://img.shields.io/badge/Software_Testing-E11D48?style=flat-square" alt="Software Testing" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square" alt="pytest" /> <img src="https://img.shields.io/badge/pytest--cov-176B87?style=flat-square" alt="pytest-cov" /> <img src="https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square" alt="Python 3.12" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/EN_%2F_PT--BR_%2F_ES-334155?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
+<p>Aprende pruebas de software con Python y pytest: diseño de casos, fixtures, dobles de prueba, bases de datos, pruebas inestables y cobertura, con proyectos prácticos, desafíos y preparación para entrevistas técnicas.</p>
+<p><img src="https://img.shields.io/github/stars/RamonRDR/software-testing-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/software-testing-study-guide?style=flat-square" alt="Forks" /></p>
+</td>
+</tr>
 </table>
 <!-- learning-hub:end -->
 
