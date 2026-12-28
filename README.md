@@ -19,9 +19,13 @@
 
 <h2 align="center">About me</h2>
 
+<div align="justify">
+
 I develop software at the intersection of **backend engineering, enterprise automation, and applied AI**. My work turns complex workflows into maintainable systems with testing, traceability, controlled releases, and thoughtful failure recovery.
 
 I work primarily with **Python, APIs, integrations, and automation**, while also building full-stack and agent-enabled applications. Private enterprise work is presented only through sanitized, high-level descriptions.
+
+</div>
 
 ---
 
@@ -51,11 +55,17 @@ I work primarily with **Python, APIs, integrations, and automation**, while also
 
 <p align="center"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker Compose" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="GitLab CI" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square" alt="CI/CD" /> <img src="https://img.shields.io/badge/Python_Packaging-5279AA?style=flat-square" alt="Python Packaging" /> <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square" alt="cPanel" /> <img src="https://img.shields.io/badge/PM2-198A48?style=flat-square" alt="PM2" /> <img src="https://img.shields.io/badge/PyInstaller-315C8A?style=flat-square" alt="PyInstaller" /> <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&amp;logo=npm&amp;logoColor=white" alt="npm" /> <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat-square" alt="Hostinger" /> <img src="https://img.shields.io/badge/CloudLinux_Passenger-4B5563?style=flat-square" alt="CloudLinux Passenger" /> <img src="https://img.shields.io/badge/Static_export-111111?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Static export" /> <img src="https://img.shields.io/badge/.htaccess-475569?style=flat-square" alt=".htaccess" /> <img src="https://img.shields.io/badge/Manual_deployment-6C757D?style=flat-square" alt="Manual deployment" /> <img src="https://img.shields.io/badge/ZIP_packaging-5391FE?style=flat-square" alt="ZIP packaging" /> <img src="https://img.shields.io/badge/SEO_canonical_%2F_hreflang-357A38?style=flat-square" alt="SEO canonical / hreflang" /> <img src="https://img.shields.io/badge/Open_Graph-1877F2?style=flat-square" alt="Open Graph" /> <img src="https://img.shields.io/badge/Schema.org_JSON-LD-F7931E?style=flat-square" alt="Schema.org JSON-LD" /> <img src="https://img.shields.io/badge/Sitemap_%2F_robots-357A38?style=flat-square" alt="Sitemap / robots" /> <img src="https://img.shields.io/badge/Open_Graph_image_generation-1877F2?style=flat-square" alt="Open Graph image generation" /> <img src="https://img.shields.io/badge/Twitter_Cards-1DA1F2?style=flat-square" alt="Twitter Cards" /> <img src="https://img.shields.io/badge/Environment-aware_robots.txt-4B5563?style=flat-square" alt="Environment-aware robots.txt" /> <img src="https://img.shields.io/badge/Vercel_environment-aware-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel environment-aware" /></p>
 
+<div align="justify">
+
 *These groups show hands-on technologies and workflows, not certifications or proficiency percentages.*
+
+</div>
 
 ---
 
 <h2 align="center">Selected impact</h2>
+
+<div align="justify">
 
 **WEG S.A. | Accounting close milestone:** Helped address a longstanding accounting close challenge through process analysis and BAS-assisted automation. In the first month of BAS adoption, the accounting team completed the monthly close **27 minutes ahead of its target**; subsequent improvements brought that margin to **approximately two hours ahead of target**.
 
@@ -64,6 +74,8 @@ I work primarily with **Python, APIs, integrations, and automation**, while also
 - Helped remove approximately **20 person-hours of repetitive work** from an intercompany accounting workflow.
 
 - BAS internal testing: a **2,760-passing-test snapshot** shared by the project owner; the underlying enterprise CI run is private, with review and release controls documented separately.
+
+</div>
 
 ---
 
@@ -82,21 +94,27 @@ I work primarily with **Python, APIs, integrations, and automation**, while also
 <p align="center"><img src="https://img.shields.io/badge/Pillow-6B77A5?style=flat-square" alt="Pillow" /> <img src="https://img.shields.io/badge/PyMuPDF-8A694A?style=flat-square" alt="PyMuPDF" /> <img src="https://img.shields.io/badge/PyGetWindow-456A95?style=flat-square" alt="PyGetWindow" /> <img src="https://img.shields.io/badge/pywin32-3378AA?style=flat-square" alt="pywin32" /> <img src="https://img.shields.io/badge/screeninfo-576987?style=flat-square" alt="screeninfo" /> <img src="https://img.shields.io/badge/PyInstaller-315C8A?style=flat-square" alt="PyInstaller" /></p>
 <p align="center"><strong>Quality & workflows</strong></p>
 <p align="center"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /> <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="GitLab CI" /> <img src="https://img.shields.io/badge/SDD-586D8C?style=flat-square" alt="SDD" /> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square" alt="CI/CD" /></p>
-<p><strong>Developed at WEG S.A.</strong> WEG is a Brazilian multinational headquartered in Jaraguá do Sul, Santa Catarina, and <a href="https://www.weg.net/institutional/RW/en/this-is-weg">one of the world's largest electric motor manufacturers</a>. This work combined firsthand accounting-domain knowledge with software engineering to address recurring operational bottlenecks.</p>
-<p><strong>Validated and adopted at WEG.</strong> BAS was built as a real internal accounting automation tool, underwent the organization's approval process and became part of its operational workflow. It continued to be used after my departure. Later extensions may build on that foundation, but no internal roadmap is claimed here.</p>
-<p>A modular Python accounting automation solution that evolved from a Flet desktop interface to API-triggered background execution, integrating SAP workflows, automated evidence generation, validation, logging and recovery.</p>
-<p><strong>27 min ahead</strong> · Accounting close target in the first month of BAS adoption<br/>
+<p align="justify"><strong>Developed at WEG S.A.</strong> WEG is a Brazilian multinational headquartered in Jaraguá do Sul, Santa Catarina, and <a href="https://www.weg.net/institutional/RW/en/this-is-weg">one of the world's largest electric motor manufacturers</a>. This work combined firsthand accounting-domain knowledge with software engineering to address recurring operational bottlenecks.</p>
+<p align="justify"><strong>Validated and adopted at WEG.</strong> BAS was built as a real internal accounting automation tool, underwent the organization's approval process and became part of its operational workflow. It continued to be used after my departure. Later extensions may build on that foundation, but no internal roadmap is claimed here.</p>
+<p align="justify">A modular Python accounting automation solution that evolved from a Flet desktop interface to API-triggered background execution, integrating SAP workflows, automated evidence generation, validation, logging and recovery.</p>
+<p align="justify"><strong>27 min ahead</strong> · Accounting close target in the first month of BAS adoption<br/>
 <strong>~2h ahead</strong> · Accounting close target after subsequent improvements<br/><strong>2,760</strong> · Passing tests in latest owner-supplied private CI snapshot<br/>
 <strong>~20h</strong> · Manual work reduced in a selected routine<br/>
 <strong>30–40 → ~10 → ~3 min</strong> · Human handling time per task across three stages (manual → BAS-assisted → API-triggered)</p>
-<p><em>Source code and proprietary business details are private. Only non-sensitive architecture and engineering outcomes are described here.</em></p>
-<p><small><em>Stack and test counts reflect the owner's supplied BAS v2.8.0 screenshot. The enterprise source code and CI run are private and have not been independently inspected here.</em></small></p>
+<p align="justify"><em>Source code and proprietary business details are private. Only non-sensitive architecture and engineering outcomes are described here.</em></p>
+<p align="justify"><small><em>Stack and test counts reflect the owner's supplied BAS v2.8.0 screenshot. The enterprise source code and CI run are private and have not been independently inspected here.</em></small></p>
 </td></tr>
 </table>
 
 <h3 align="center">BAS architecture (sanitized)</h3>
 
+<div align="justify">
+
 Three successive ways of processing a ServiceNow/WBS accounting task. **The timings below represent active human work per task**, not total background processing time. The BAS continues executing SAP operations and generating deliverables even when nobody is manually handling the activity.
+
+</div>
+
+<div align="center">
 
 | Stage | Human handling per task | Execution model |
 | --- | ---: | --- |
@@ -104,9 +122,15 @@ Three successive ways of processing a ServiceNow/WBS accounting task. **The timi
 | 2. Operator-run BAS | **~10 min** | BAS automates SAP and artifacts; human uploads evidence |
 | 3. ServiceNow + API + BAS | **~3 min** | API-triggered background work; human audits and closes |
 
-#### Phase 1 · Fully manual workflow
+</div>
+
+<h4 align="center">Phase 1 · Fully manual workflow</h4>
+
+<div align="justify">
 
 A person takes the ServiceNow task, performs the SAP postings and values manually, creates Excel/PDF files, logs and screenshots, saves the evidence on the network, uploads artifacts and folder links to ServiceNow, and closes the task.
+
+</div>
 
 ~~~mermaid
 flowchart LR
@@ -134,9 +158,13 @@ flowchart LR
     class DONE audit
 ~~~
 
-#### Phase 2 · BAS-assisted execution
+<h4 align="center">Phase 2 · BAS-assisted execution</h4>
+
+<div align="justify">
 
 ServiceNow still assigns the task to the queue. A person opens BAS and starts the run. BAS handles SAP entries, file creation, screenshots, logs and network evidence; the person then attaches the generated results in ServiceNow and closes the task.
+
+</div>
 
 ~~~mermaid
 flowchart LR
@@ -164,9 +192,13 @@ flowchart LR
     class DONE audit
 ~~~
 
-#### Phase 3 · API-triggered background execution
+<h4 align="center">Phase 3 · API-triggered background execution</h4>
+
+<div align="justify">
 
 ServiceNow triggers BAS through an API. BAS executes the SAP and evidence workflow in the background and makes the outputs available in ServiceNow. Only then does the task enter the human queue for an audit of the generated files and final closure.
+
+</div>
 
 ~~~mermaid
 flowchart LR
@@ -194,13 +226,17 @@ flowchart LR
     class HANDOFF,DONE audit
 ~~~
 
-<p><small><em>Measurement note: The final ~3 minutes reflects human verification and task closure. API execution, SAP processing, file generation and delivery continue in the background; no automated runtime is claimed here.</em></small></p>
+<p align="justify"><small><em>Measurement note: The final ~3 minutes reflects human verification and task closure. API execution, SAP processing, file generation and delivery continue in the background; no automated runtime is claimed here.</em></small></p>
 
 <hr />
 
 <h2 align="center">AI-assisted engineering workflow</h2>
 
+<div align="justify">
+
 An iterative, **human-orchestrated** process used in development: AI tools assist with implementation and review, automated checks verify changes, and a person decides when to integrate. This is not a claim of autonomous agents exchanging private code without oversight.
+
+</div>
 
 ~~~mermaid
 flowchart LR
@@ -232,13 +268,21 @@ flowchart LR
     class MAIN main
 ~~~
 
+<div align="justify">
+
 Review findings are routed back to the coding agent for corrections. After each change, automated checks and independent review run again; human approval remains the final gate.
+
+</div>
 
 ---
 
 <h2 align="center">Selected public projects</h2>
 
+<div align="justify">
+
 Public source code is linked below. Badges reflect technologies implemented in each repository; an optional external AI adapter does not imply a live paid-model deployment.
+
+</div>
 
 <h3 align="center">Backend & APIs</h3>
 
@@ -399,79 +443,37 @@ Public source code is linked below. Badges reflect technologies implemented in e
 <p align="center"><a href="https://github.com/RamonRDR/learning-hub/blob/main/README.md"><img src="assets/learning-hub/badge-en.svg" alt="Explore Learning Hub" width="207" height="34" /></a></p>
 <p align="center">Free, open-source learning resources in English, Brazilian Portuguese and Spanish, with independent study guides, practical exercises, projects and professional engineering workflows.</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/python-study-guide/blob/main/README.md">Python Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/python-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-python-en.svg" alt="Study Python" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/python-study-guide/releases/tag/v2.1.0">v2.1.0</a></small></p>
-<p><img src="https://img.shields.io/badge/PUBLIC_REPOSITORY-2EA44F?style=flat-square" alt="PUBLIC REPOSITORY" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" /> <img src="https://img.shields.io/badge/Code_Review-526D7C?style=flat-square" alt="Code Review" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/openpyxl-227245?style=flat-square" alt="openpyxl" /> <img src="https://img.shields.io/badge/requests-4B0082?style=flat-square" alt="requests" /> <img src="https://img.shields.io/badge/unittest-2E7D32?style=flat-square" alt="unittest" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-4169E1?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Multilingual Python study and reference guide (EN / PT-BR / ES) with tested examples, eight completed practical projects, documented review workflows and CI checks.</p>
-<p><small>Documented CI snapshot: <strong>406 pytest passes on Linux</strong>, 63 on Windows, <strong>184 validated examples</strong> and <strong>2,487 Markdown links checked</strong>. Platform test suites overlap; counts must not be summed. <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/34731456104">Quality run evidence</a>.</small></p>
+<p align="center">
+<a href="https://github.com/RamonRDR/python-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-python-en.svg" alt="Study Python" width="207" height="34" /></a>
+<a href="https://github.com/RamonRDR/git-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-git-en.svg" alt="Study Git" width="207" height="34" /></a>
+<a href="https://github.com/RamonRDR/sql-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-sql-en.svg" alt="Study SQL" width="207" height="34" /></a>
+<a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-terminal-en.svg" alt="Study Terminal" width="207" height="34" /></a>
+<a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-http-api-en.svg" alt="Study HTTP &amp; API" width="207" height="34" /></a>
+<a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-fastapi-en.svg" alt="Study FastAPI" width="207" height="34" /></a>
+<a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-software-testing-en.svg" alt="Study Software Testing" width="207" height="34" /></a>
+</p>
 
-<p><img src="https://img.shields.io/github/stars/RamonRDR/python-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/python-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/git-study-guide/blob/main/README.md">Git Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/git-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-git-en.svg" alt="Study Git" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/git-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
-<p><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Learn version control, collaboration, GitHub and GitLab, safe recovery, CI/CD and professional workflows through practical lessons and exercises.</p>
-<p><img src="https://img.shields.io/github/stars/RamonRDR/git-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/git-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/sql-study-guide/blob/main/README.md">SQL Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/sql-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-sql-en.svg" alt="Study SQL" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/sql-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
-<p><img src="https://img.shields.io/badge/SQL-F5B416?style=flat-square" alt="SQL" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-4169E1?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Learn relational databases and SQL with SQLite and PostgreSQL: queries, joins, data modeling, transactions, performance and security, through practical projects, exercises and interview preparation.</p>
-<p><img src="https://img.shields.io/github/stars/RamonRDR/sql-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/sql-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/README.md">Terminal &amp; CLI Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-terminal-en.svg" alt="Study Terminal" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/terminal-cli-study-guide/releases/tag/v1.1.0">v1.1.0</a></small></p>
-<p><img src="https://img.shields.io/badge/CMD-4D4D4D?style=flat-square&amp;logo=windowsterminal&amp;logoColor=white" alt="CMD" /> <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Zsh-F15A24?style=flat-square&amp;logo=zsh&amp;logoColor=white" alt="Zsh" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python stdlib" /> <img src="https://img.shields.io/badge/EN_%2F_PT-BR_%2F_ES-0E7A3C?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Learn cross-platform terminals and command lines with CMD, PowerShell, Bash and Zsh: navigation, files, text processing, shell scripting and automation, through practical projects, challenges and interview preparation.</p>
-<p><img src="https://img.shields.io/github/stars/RamonRDR/terminal-cli-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/terminal-cli-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/README.md">HTTP &amp; API Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-http-api-en.svg" alt="Study HTTP &amp; API" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/http-api-study-guide/releases/tag/v1.1.0">v1.1.0</a></small></p>
-<p><img src="https://img.shields.io/badge/HTTP-8B5CF6?style=flat-square" alt="HTTP" /> <img src="https://img.shields.io/badge/REST-176B87?style=flat-square" alt="REST" /> <img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square" alt="OpenAPI 3.1" /> <img src="https://img.shields.io/badge/curl-073551?style=flat-square" alt="curl" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square" alt="Python stdlib" /> <img src="https://img.shields.io/badge/EN_%2F_PT--BR_%2F_ES-334155?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Learn HTTP, REST and API contracts with curl, a local practice API, practical projects, and technical interview preparation.</p>
-<p><img src="https://img.shields.io/github/stars/RamonRDR/http-api-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/http-api-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/README.md">FastAPI Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-fastapi-en.svg" alt="Study FastAPI" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/fastapi-study-guide/releases/tag/v1.1.0">v1.1.0</a></small></p>
-<p><img src="https://img.shields.io/badge/FastAPI-EC4899?style=flat-square" alt="FastAPI" /> <img src="https://img.shields.io/badge/Pydantic-BE185D?style=flat-square" alt="Pydantic" /> <img src="https://img.shields.io/badge/SQLAlchemy-176B87?style=flat-square" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square" alt="pytest" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/EN_%2F_PT--BR_%2F_ES-334155?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Learn to build Python APIs with FastAPI and Pydantic: databases, security, tests and OpenAPI contracts, with a practice service, practical projects, challenges and technical interview preparation.</p>
-<p><img src="https://img.shields.io/github/stars/RamonRDR/fastapi-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/fastapi-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/README.md">Software Testing Study Guide</a></h3>
-<p><a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/README.md"><img src="assets/learning-hub/study-software-testing-en.svg" alt="Study Software Testing" width="207" height="34" /></a></p>
-<p><small>Published release: <a href="https://github.com/RamonRDR/software-testing-study-guide/releases/tag/v1.0.0">v1.0.0</a></small></p>
-<p><img src="https://img.shields.io/badge/Software_Testing-E11D48?style=flat-square" alt="Software Testing" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square" alt="pytest" /> <img src="https://img.shields.io/badge/pytest--cov-176B87?style=flat-square" alt="pytest-cov" /> <img src="https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square" alt="Python 3.12" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/EN_%2F_PT--BR_%2F_ES-334155?style=flat-square" alt="EN / PT-BR / ES" /> <img src="https://img.shields.io/badge/MIT_License-2E7D32?style=flat-square" alt="MIT License" /></p>
-<p>Learn software testing with Python and pytest: case design, fixtures, test doubles, databases, flaky tests and coverage, through practical projects, challenges and technical interview preparation.</p>
-<p><img src="https://img.shields.io/github/stars/RamonRDR/software-testing-study-guide?style=flat-square" alt="Stars" /> <img src="https://img.shields.io/github/forks/RamonRDR/software-testing-study-guide?style=flat-square" alt="Forks" /></p>
-</td>
-</tr>
+<table align="center">
+<thead><tr><th scope="col">Guide</th><th scope="col">What you study</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/RamonRDR/python-study-guide/blob/main/README.md"><strong>Python</strong></a><br/><a href="https://github.com/RamonRDR/python-study-guide/releases/tag/v2.1.0">v2.1.0</a></td><td>Multilingual Python study and reference guide (EN / PT-BR / ES) with tested examples, eight completed practical projects, documented review workflows and CI checks.</td></tr>
+<tr><td><a href="https://github.com/RamonRDR/git-study-guide/blob/main/README.md"><strong>Git</strong></a><br/><a href="https://github.com/RamonRDR/git-study-guide/releases/tag/v1.0.0">v1.0.0</a></td><td>Learn version control, collaboration, GitHub and GitLab, safe recovery, CI/CD and professional workflows through practical lessons and exercises.</td></tr>
+<tr><td><a href="https://github.com/RamonRDR/sql-study-guide/blob/main/README.md"><strong>SQL</strong></a><br/><a href="https://github.com/RamonRDR/sql-study-guide/releases/tag/v1.0.0">v1.0.0</a></td><td>Learn relational databases and SQL with SQLite and PostgreSQL: queries, joins, data modeling, transactions, performance and security, through practical projects, exercises and interview preparation.</td></tr>
+<tr><td><a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/README.md"><strong>Terminal &amp; CLI</strong></a><br/><a href="https://github.com/RamonRDR/terminal-cli-study-guide/releases/tag/v1.1.0">v1.1.0</a></td><td>Learn cross-platform terminals and command lines with CMD, PowerShell, Bash and Zsh: navigation, files, text processing, shell scripting and automation, through practical projects, challenges and interview preparation.</td></tr>
+<tr><td><a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/README.md"><strong>HTTP &amp; API</strong></a><br/><a href="https://github.com/RamonRDR/http-api-study-guide/releases/tag/v1.1.0">v1.1.0</a></td><td>Learn HTTP, REST and API contracts with curl, a local practice API, practical projects, and technical interview preparation.</td></tr>
+<tr><td><a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/README.md"><strong>FastAPI</strong></a><br/><a href="https://github.com/RamonRDR/fastapi-study-guide/releases/tag/v1.1.0">v1.1.0</a></td><td>Learn to build Python APIs with FastAPI and Pydantic: databases, security, tests and OpenAPI contracts, with a practice service, practical projects, challenges and technical interview preparation.</td></tr>
+<tr><td><a href="https://github.com/RamonRDR/software-testing-study-guide/blob/main/README.md"><strong>Software Testing</strong></a><br/><a href="https://github.com/RamonRDR/software-testing-study-guide/releases/tag/v1.0.0">v1.0.0</a></td><td>Learn software testing with Python and pytest: case design, fixtures, test doubles, databases, flaky tests and coverage, through practical projects, challenges and technical interview preparation.</td></tr>
+</tbody>
 </table>
+
+<p align="justify"><small>Python CI snapshot (2026-11-28 UTC): <strong>406 pytest passes on Linux</strong>, 63 on Windows, <strong>210 validated examples</strong> and <strong>9,354 Markdown links checked</strong>. Platform test suites overlap; counts must not be summed. <a href="https://github.com/RamonRDR/python-study-guide/actions/runs/46165300648">Quality run evidence</a>.</small></p>
 <!-- learning-hub:end -->
 
 ---
 
 <h2 align="center">How I approach engineering</h2>
+
+<div align="justify">
 
 - Understand business rules before automating them.
 
@@ -483,9 +485,13 @@ Public source code is linked below. Badges reflect technologies implemented in e
 
 - Use AI as an engineering aid, with independent review and human accountability.
 
+</div>
+
 ---
 
 <h2 align="center">Education & professional training</h2>
+
+<div align="justify">
 
 **Academic education**
 
@@ -513,6 +519,8 @@ Public source code is linked below. Badges reflect technologies implemented in e
 - **Generative AI for Finance & Accounting** · LinkedIn Learning · 46m.
 
 **Languages:** Portuguese (native) · English (advanced working proficiency) · Spanish (intermediate).
+
+</div>
 
 ---
 
